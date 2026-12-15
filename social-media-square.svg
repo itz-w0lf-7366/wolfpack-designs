@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <title>Editable square social media post starter</title>
+  <desc>A simple editable square layout with a headline, supporting text, and call-to-action.</desc>
+  <rect width="1080" height="1080" fill="#F8FAFC"/>
+  <circle cx="910" cy="160" r="230" fill="#DBEAFE"/>
+  <circle cx="130" cy="970" r="250" fill="#E0F2FE"/>
+  <g id="content" font-family="Arial, sans-serif" fill="#14213D">
+    <text x="100" y="170" font-size="30" letter-spacing="5">YOUR BRAND</text>
+    <text x="100" y="430" font-size="92" font-weight="700">Your headline</text>
+    <text x="100" y="525" font-size="42">Add a short supporting message here.</text>
+    <rect x="100" y="650" width="330" height="92" rx="18" fill="#2563EB"/>
+    <text x="265" y="709" font-size="30" text-anchor="middle" fill="#FFFFFF">CALL TO ACTION</text>
+  </g>
+  <text x="100" y="950" font-family="Arial, sans-serif" font-size="24" fill="#475569">Replace the text and colors to make it your own.</text>
+</svg>

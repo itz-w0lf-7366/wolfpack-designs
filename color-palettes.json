@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Clear & Confident",
+    "description": "A balanced blue palette for clear, professional layouts.",
+    "colors": [
+      {
+        "name": "Deep Navy",
+        "hex": "#14213D"
+      },
+      {
+        "name": "Blue",
+        "hex": "#2563EB"
+      },
+      {
+        "name": "Sky",
+        "hex": "#93C5FD"
+      },
+      {
+        "name": "Off White",
+        "hex": "#F8FAFC"
+      },
+      {
+        "name": "Charcoal",
+        "hex": "#1F2937"
+      }
+    ],
+    "usage_note": "Check text/background contrast before using small text."
+  },
+  {
+    "name": "Warm & Friendly",
+    "description": "Warm neutral tones with a terracotta accent.",
+    "colors": [
+      {
+        "name": "Espresso",
+        "hex": "#3B2F2F"
+      },
+      {
+        "name": "Terracotta",
+        "hex": "#C66B4E"
+      },
+      {
+        "name": "Sand",
+        "hex": "#E9D8C5"
+      },
+      {
+        "name": "Cream",
+        "hex": "#FAF5EF"
+      },
+      {
+        "name": "Olive",
+        "hex": "#6B705C"
+      }
+    ],
+    "usage_note": "Use the darker colors for text and verify contrast for each pairing."
+  },
+  {
+    "name": "Fresh & Minimal",
+    "description": "A clean green palette for simple, modern layouts.",
+    "colors": [
+      {
+        "name": "Forest",
+        "hex": "#164E3B"
+      },
+      {
+        "name": "Green",
+        "hex": "#2F855A"
+      },
+      {
+        "name": "Mint",
+        "hex": "#A7F3D0"
+      },
+      {
+        "name": "Pale",
+        "hex": "#F0FDF4"
+      },
+      {
+        "name": "Slate",
+        "hex": "#334155"
+      }
+    ],
+    "usage_note": "Use strong dark-on-light combinations for body copy."
+  }
+]

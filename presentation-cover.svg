@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <title>Editable presentation cover starter</title>
+  <desc>A widescreen cover with a large title area and geometric accent.</desc>
+  <rect width="1600" height="900" fill="#14213D"/>
+  <circle cx="1320" cy="250" r="330" fill="#2563EB"/>
+  <circle cx="1450" cy="690" r="210" fill="#93C5FD"/>
+  <g font-family="Arial, sans-serif">
+    <text x="120" y="180" font-size="32" letter-spacing="6" fill="#BFDBFE">YOUR BRAND / PRESENTATION</text>
+    <text x="120" y="430" font-size="104" font-weight="700" fill="#FFFFFF">Presentation</text>
+    <text x="120" y="545" font-size="104" font-weight="700" fill="#FFFFFF">Title Goes Here</text>
+    <text x="125" y="650" font-size="36" fill="#DBEAFE">A short subtitle or date</text>
+  </g>
+</svg>
